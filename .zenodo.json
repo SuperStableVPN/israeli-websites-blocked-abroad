@@ -1,0 +1,13 @@
+{
+  "title": "Israeli websites that block access from abroad: 106 sites checked on 23 October 2026",
+  "upload_type": "dataset",
+  "description": "<p>Access check of 106 Israeli websites (government, health funds, hospitals, banks, pension, municipalities, telecom, transport, army, education, shopping) opened in an ordinary browser on a home internet connection in Canada on 23 October 2026. 56 opened, 50 blocked access. Where a service has a personal area, its login page was opened; a service with several addresses is marked blocked if any of them did not load.</p><p>Full write-up: <a href=\"https://superstablevpn.ca/en/guides/israeli-sites-access-check/\">Which Israeli Websites Block Access from Abroad</a>.</p>",
+  "creators": [{"name": "Rozenberg, Arkady", "affiliation": "SuperStableVPN"}],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "2026.10.23",
+  "keywords": ["Israel", "geo-blocking", "website accessibility", "Israelis abroad", "open data"],
+  "related_identifiers": [
+    {"identifier": "https://superstablevpn.ca/en/guides/israeli-sites-access-check/", "relation": "isDocumentedBy", "resource_type": "publication-other"}
+  ]
+}
