@@ -9,6 +9,7 @@ authors:
 date-released: "2026-12-09"
 version: "2026.10.23"
 license: CC-BY-4.0
+doi: 10.5281/zenodo.25027318
 url: "https://superstablevpn.ca/en/guides/israeli-sites-access-check/"
 repository-code: "https://github.com/SuperStableVPN/israeli-websites-blocked-abroad"
 abstract: "Access check of 106 Israeli websites (government, health funds, hospitals, banks, pension, municipalities, telecom, transport, army, education, shopping) opened from a home internet connection in Canada on 23 October 2026. 56 opened, 50 blocked access."

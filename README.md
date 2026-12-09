@@ -7,6 +7,7 @@ A dataset of 106 Israeli websites (government, health funds, hospitals, banks, p
 The sites that block access from abroad include the Israel Tax Authority, the pension clearing house (HaMislaka HaPensionit), Clalit, Leumit, the patient portals of 13 of 15 hospitals, the five large municipalities, CityPay, HOT, Yes, Israel Post, the IDF personal area, Mashov, Shufersal and Yad2. Every bank and credit card login on the list opened.
 
 - Data: [`data/2026-10-23.csv`](data/2026-10-23.csv)
+- Archived copy with a DOI: [10.5281/zenodo.25027318](https://doi.org/10.5281/zenodo.25027318)
 - Full write-up with the reasons behind each group: [Which Israeli Websites Block Access from Abroad](https://superstablevpn.ca/en/guides/israeli-sites-access-check/)
 
 ## Summary by category
@@ -245,4 +246,4 @@ Found a mistake or a site that changed? Open an issue.
 
 The data is published under [CC BY 4.0](LICENSE): use it freely, with attribution.
 
-> SuperStableVPN (2026). *Israeli websites that block access from abroad: 106 sites checked on 23 October 2026.* https://superstablevpn.ca/en/guides/israeli-sites-access-check/
+> Rozenberg, A. (2026). *Israeli websites that block access from abroad: 106 sites checked on 23 October 2026* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25027318 · https://superstablevpn.ca/en/guides/israeli-sites-access-check/
