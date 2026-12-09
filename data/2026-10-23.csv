@@ -1,0 +1,107 @@
+category,service,urls,status,checked_on,checked_from,guide
+Government and tax,"gov.il: website, national login, personal area",gov.il ; login.gov.il ; my.gov.il,open,2026-10-23,CA,
+Government and tax,Government payments,ecom.gov.il/voucherspa,open,2026-10-23,CA,
+Government and tax,"GoVisit, government appointments",govisit.gov.il,open,2026-10-23,CA,
+Government and tax,"Embassies and consulates, mission pages",embassies.gov.il/newyork,open,2026-10-23,CA,
+Government and tax,Har HaKesef,itur.mof.gov.il,open,2026-10-23,CA,
+Government and tax,Har HaBituach,harb.cma.gov.il,open,2026-10-23,CA,
+Government and tax,Bank of Israel,boi.org.il,open,2026-10-23,CA,
+Government and tax,"Bituach Leumi, website and personal area",btl.gov.il ; ps.btl.gov.il,open,2026-10-23,CA,
+Government and tax,"Israel Tax Authority, website and personal area",misim.gov.il ; secapp.taxes.gov.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israel-tax-authority-from-abroad/
+"Courts, debts and property","Net HaMishpat, courts",court.gov.il,open,2026-10-23,CA,
+"Courts, debts and property","Hotza'a LaPoal, personal area",publicsso.eca.gov.il,open,2026-10-23,CA,
+"Courts, debts and property",Tabu extract,mekarkein-online.justice.gov.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/tabu-extract-from-abroad/
+"Courts, debts and property","Israel Land Authority, personal area",my.land.gov.il,open,2026-10-23,CA,
+"Courts, debts and property",Fines collection centre,mgk.eca.gov.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-fines-from-abroad/
+Health funds,Maccabi,online.maccabi4u.co.il,open,2026-10-23,CA,
+Health funds,Meuhedet,login.meuhedet.co.il,open,2026-10-23,CA,
+Health funds,Clalit,e-services.clalit.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/clalit-online-from-abroad/
+Health funds,"Leumit, website and personal area",leumit.co.il ; online.leumit.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/leumit-from-abroad/
+Hospitals,"Ichilov, personal medical record",tasmc.org.il/bewell,open,2026-10-23,CA,
+Hospitals,"Shaare Zedek, patient portal",customerportal.szmc.org.il,open,2026-10-23,CA,
+Hospitals,"Sheba, personal area",shebaconnect.sheba.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/sheba-connect-from-abroad/
+Hospitals,"Rambam, Rambam4U",4u.rambam.health.gov.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-hospital-portals-from-abroad/
+Hospitals,"Assuta, whole site",assuta.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-hospital-portals-from-abroad/
+Hospitals,Wolfson,apollo-wolfson.idgmc.org,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-hospital-portals-from-abroad/
+Hospitals,Galilee Medical Center,apollo-gmc.idgmc.org,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-hospital-portals-from-abroad/
+Hospitals,Hillel Yaffe,apollo-hillel-yaffe.idgmc.org,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-hospital-portals-from-abroad/
+Hospitals,Shamir — Assaf Harofeh,apollo-shamir.idgmc.org,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-hospital-portals-from-abroad/
+Hospitals,Poriya,apollo-poria.idgmc.org,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-hospital-portals-from-abroad/
+Hospitals,Ziv,apollo-ziv.idgmc.org,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-hospital-portals-from-abroad/
+Hospitals,Bnai Zion,apollo-bnei-zion.idgmc.org,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-hospital-portals-from-abroad/
+Hospitals,Barzilai,apollo-barzilai.idgmc.org,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-hospital-portals-from-abroad/
+Hospitals,Mazor,apollo-mazor.idgmc.org,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-hospital-portals-from-abroad/
+Hospitals,Abarbanel,apollo-abarbanel.idgmc.org,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-hospital-portals-from-abroad/
+Banks and credit cards,Hapoalim,login.bankhapoalim.co.il,open,2026-10-23,CA,
+Banks and credit cards,Leumi,hb2.bankleumi.co.il,open,2026-10-23,CA,
+Banks and credit cards,Discount,start.telebank.co.il,open,2026-10-23,CA,
+Banks and credit cards,Mercantile,mercantile.co.il,open,2026-10-23,CA,
+Banks and credit cards,"Mizrahi-Tefahot, login window",mizrahi-tefahot.co.il,open,2026-10-23,CA,
+Banks and credit cards,"First International, login window",fibi.co.il,open,2026-10-23,CA,
+Banks and credit cards,Isracard,digital.isracard.co.il,open,2026-10-23,CA,
+Banks and credit cards,Max,max.co.il/login,open,2026-10-23,CA,
+Banks and credit cards,Cal,digital-web.cal-online.co.il,open,2026-10-23,CA,
+Banks and credit cards,"Bit, website",bitpay.co.il,open,2026-10-23,CA,
+Investments,"IBI, trading and personal area",sparkibi.ordernet.co.il ; mycapital.ibi.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-brokerage-from-abroad/
+Investments,Meitav Trade,customers.meitav.co.il/v2/login/loginTrade,open,2026-10-23,CA,
+Investments,Psagot Trade,trade.psagot.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-brokerage-from-abroad/
+Investments,"Excellence, trading and personal area",extradepro.xnes.co.il ; xnes.co.il,open,2026-10-23,CA,
+"Pension, insurance and payslips","Harel, login page",harel-group.co.il,open,2026-10-23,CA,
+"Pension, insurance and payslips",Menora,menoramivt.co.il/customer-login,open,2026-10-23,CA,
+"Pension, insurance and payslips",Phoenix,my.fnx.co.il,open,2026-10-23,CA,
+"Pension, insurance and payslips",Meitav,customers.meitav.co.il,open,2026-10-23,CA,
+"Pension, insurance and payslips",Altshuler Shaham,online.as-invest.co.il,open,2026-10-23,CA,
+"Pension, insurance and payslips","Clal, login window",clalbit.co.il,open,2026-10-23,CA,
+"Pension, insurance and payslips",Pension clearing house (HaMislaka HaPensionit),swiftness.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/mislaka-from-abroad/
+"Pension, insurance and payslips","Migdal, website and personal area",migdal.co.il ; my.migdal.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-pension-fund-from-abroad/
+"Pension, insurance and payslips",Hilannet,net.hilan.co.il,open,2026-10-23,CA,
+"Pension, insurance and payslips",Malam,malam-payroll.com,open,2026-10-23,CA,
+"Pension, insurance and payslips","Michpal+, payslips",michpaliram.co.il,open,2026-10-23,CA,
+"Municipalities, water and gas",Israel Electric Company,iec.co.il/login,open,2026-10-23,CA,
+"Municipalities, water and gas","Mei Sheva, Beersheba, personal area",mast.co.il,open,2026-10-23,CA,
+"Municipalities, water and gas","Mei Avivim, Tel Aviv, personal area",myavivim.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/tel-aviv-arnona-from-abroad/
+"Municipalities, water and gas","Mei Carmel, Haifa, personal area",city4u.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/haifa-arnona-from-abroad/
+"Municipalities, water and gas","Hagihon, Jerusalem, whole site",hagihon.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/jerusalem-arnona-from-abroad/
+"Municipalities, water and gas","Supergas, whole site",supergas-power.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-gas-company-from-abroad/
+"Municipalities, water and gas","Amisragas, whole site",amisragas.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-gas-company-from-abroad/
+"Municipalities, water and gas","CityPay, municipal bills",citypay.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-payments-from-abroad/
+"Municipalities, water and gas",Tel Aviv-Yafo municipality,tel-aviv.gov.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/tel-aviv-arnona-from-abroad/
+"Municipalities, water and gas",Jerusalem municipality,jerusalem.muni.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/jerusalem-arnona-from-abroad/
+"Municipalities, water and gas",Haifa municipality,haifa.muni.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/haifa-arnona-from-abroad/
+"Municipalities, water and gas",Beersheba municipality,beer-sheva.muni.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/beersheba-arnona-from-abroad/
+"Municipalities, water and gas","Rishon LeZion municipality, website and personal area, including water",rishonlezion.muni.il ; my.rishonlezion.muni.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/rishon-lezion-arnona-from-abroad/
+Telecom and TV,"Bezeq, website and personal area",bezeq.co.il ; my.bezeq.co.il,open,2026-10-23,CA,
+Telecom and TV,"Partner, personal area",partner.co.il,open,2026-10-23,CA,
+Telecom and TV,"Cellcom, personal area",cellcom.co.il,open,2026-10-23,CA,
+Telecom and TV,"Pelephone, personal area",pelephone.co.il,open,2026-10-23,CA,
+Telecom and TV,"Golan Telecom, personal area",golantelecom.co.il,open,2026-10-23,CA,
+Telecom and TV,"019 Mobile, personal area",019mobile.co.il,open,2026-10-23,CA,
+Telecom and TV,Bezeq International,bezeqint.net,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/bezeq-international-from-abroad/
+Telecom and TV,HOT,hot.net.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/hot-from-abroad/
+Telecom and TV,HOT Mobile,hotmobile.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/hot-mobile-from-abroad/
+Telecom and TV,Yes,yes.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/yes-tv-from-abroad/
+Transport,"Police fines, appeal form",govforms.gov.il,open,2026-10-23,CA,
+Transport,Rav-Kav Online,ravkavonline.co.il,open,2026-10-23,CA,
+Transport,"Pango, personal area",pango.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/pango-from-abroad/
+Transport,"Carmel Tunnels, personal area",carmeltunnels.co.il,open,2026-10-23,CA,
+Transport,Fast Lane,fastlane.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/kvish-6-from-abroad/
+Transport,Route 6,kvish6.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/kvish-6-from-abroad/
+Army,"IDF reservists' site, personal area",miluim.idf.il,open,2026-10-23,CA,
+Army,IDF soldiers' personal area,my.idf.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/idf-portals-from-abroad/
+Army,IDF Prat portal and certificates,prat.idf.il ; ishurim.prat.idf.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/idf-portals-from-abroad/
+Education,"Technion, student portal",students.technion.ac.il,open,2026-10-23,CA,
+Education,"Tel Aviv University, student personal area",my.tau.ac.il,open,2026-10-23,CA,
+Education,"Hebrew University, student information",orbitlive.huji.ac.il,open,2026-10-23,CA,
+Education,"Ben-Gurion University, portal",portal.bgu.ac.il,open,2026-10-23,CA,
+Education,"Ministry of Education, bagrut certificate",students.education.gov.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-school-portals-from-abroad/
+Education,"Bar-Ilan, personal area",inbar.biu.ac.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-school-portals-from-abroad/
+Education,Mashov,web.mashov.info,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-school-portals-from-abroad/
+Education,Webtop,webtop.smartschool.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-school-portals-from-abroad/
+Shopping for family,"Shufersal Online, login",shufersal.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-supermarket-delivery-from-abroad/
+Shopping for family,Victory Online,victoryonline.co.il,open,2026-10-23,CA,
+Shopping for family,Super-Pharm,shop.super-pharm.co.il,open,2026-10-23,CA,
+Shopping for family,"BuyMe, gift cards",buyme.co.il,open,2026-10-23,CA,
+Shopping for family,Rami Levy,rami-levy.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israeli-supermarket-delivery-from-abroad/
+Shopping for family,Yad2,yad2.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/yad2-from-abroad/
+Other,Kol Zchut,kolzchut.org.il,open,2026-10-23,CA,
+Other,Israel Post,israelpost.co.il,blocked,2026-10-23,CA,https://superstablevpn.ca/en/guides/israel-post-from-abroad/
